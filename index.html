@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>منصة فنانين مصر</title>
+<meta name="claude:search" content="موقع عربي تجريبي لأخبار الفن والسينما مع حجز تذاكر الأفلام والحفلات واختيار المقاعد وتذكرة إلكترونية. تصميم أسود وذهبي يشبه المواقع السينمائية، ويضم دليل فنانين ولوحة إدارة مبسطة. البيانات تجريبية.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f6f3ec;--fg:#16140f;--card:#fff;--mut:#6b655a;--line:#e3ddcf;--gold:#b8892b;--blk:#0b0b0c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0c;--fg:#f3efe6;--card:#17171a;--mut:#a39d8f;--line:#2a2a2e;--gold:#d4a843}}
+:root[data-theme="dark"]{--bg:#0b0b0c;--fg:#f3efe6;--card:#17171a;--mut:#a39d8f;--line:#2a2a2e;--gold:#d4a843}
+*{box-sizing:border-box}html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--blk);z-index:10}
+a{color:inherit;text-decoration:none}
+header{background:var(--blk);color:#f3efe6;position:sticky;top:env(safe-area-inset-top,0px);z-index:9;border-bottom:2px solid var(--gold)}
+.wrap{max-width:1100px;margin:auto;padding:0 14px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0}
+.logo{font-weight:800;font-size:1.25rem;color:#d4a843}.logo small{display:block;font-size:.7rem;color:#bbb;font-weight:400}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1}
+nav a{padding:6px 12px;border-radius:20px;white-space:nowrap;font-size:.92rem}
+nav a.on,nav a:hover{background:#d4a843;color:#111}
+.search{background:#1d1d20;border:1px solid #333;color:#fff;border-radius:20px;padding:6px 14px;font:inherit;width:170px}
+.ticker{background:#7a1212;color:#fff;font-size:.9rem;overflow:hidden;white-space:nowrap}
+.ticker span{display:inline-block;padding:4px 0;padding-inline-start:100%;animation:t 30s linear infinite}
+@keyframes t{to{transform:translateX(100%)}}
+main{padding:18px 0 40px}
+h2{border-inline-start:5px solid var(--gold);padding-inline-start:10px;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card .b{padding:12px}.card h3{margin:0 0 4px;font-size:1.05rem}.mut{color:var(--mut);font-size:.85rem}
+.poster{aspect-ratio:3/4;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:800;font-size:1.2rem;background:linear-gradient(160deg,var(--c),#0b0b0c)}
+.wide{aspect-ratio:16/9}
+.hero{background:linear-gradient(135deg,#0b0b0c,#3a2a08);color:#f3efe6;border-radius:16px;padding:34px 22px;border:1px solid var(--gold)}
+.hero h1{margin:0 0 6px;font-size:2rem;color:#d4a843}
+.btn{background:var(--gold);color:#111;border:0;border-radius:10px;padding:8px 18px;font:inherit;font-weight:600;cursor:pointer}
+.btn.o{background:transparent;color:var(--fg);border:1px solid var(--line)}.btn:disabled{opacity:.4}
+.chip{display:inline-block;background:var(--gold);color:#111;border-radius:12px;padding:0 10px;font-size:.78rem;font-weight:600}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+select,input,textarea{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit}
+.scr{height:8px;background:var(--gold);border-radius:8px;margin:14px auto 18px;width:70%}
+.seats{display:grid;gap:6px;justify-content:center;overflow-x:auto;padding-bottom:6px}
+.s{width:30px;height:30px;border-radius:7px 7px 3px 3px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:.65rem;color:var(--mut)}
+.s.t{background:#555;cursor:not-allowed;opacity:.5}.s.p{background:var(--gold);color:#111;border-color:var(--gold)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.ticket{border:2px dashed var(--gold);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid var(--line);text-align:start}
+.note{background:rgba(212,168,67,.15);border:1px solid var(--gold);border-radius:10px;padding:8px 12px;font-size:.85rem;margin-bottom:14px}
+footer{background:var(--blk);color:#aaa;padding:20px 0;text-align:center;font-size:.85rem}
+footer a{margin:0 8px;color:#d4a843}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="#home" class="logo">🎬 منصة فنانين مصر<small>بوابتك إلى عالم الفن</small></a>
+<nav id="nav"></nav>
+<input class="search" id="q" placeholder="ابحث عن خبر أو فيلم أو فنان" aria-label="بحث">
+</div></header>
+<div class="ticker"><span id="tk"></span></div>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap"><a href="#about">من نحن</a><a href="#about">سياسة الخصوصية</a><a href="#about">الشروط والأحكام</a><a href="#about">سياسة الحجز والاسترجاع</a><a href="#admin">لوحة الإدارة</a><p>© 2026 منصة فنانين مصر — نسخة تجريبية، جميع البيانات المعروضة وهمية.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const films=[{id:1,t:'ليالي القاهرة',g:'دراما',d:'118 د',c:'#a8741a'},{id:2,t:'سر النيل',g:'تشويق',d:'104 د',c:'#1c5f7a'},{id:3,t:'عودة الغائب',g:'كوميديا',d:'96 د',c:'#7a2a4a'},{id:4,t:'آخر محطة',g:'أكشن',d:'122 د',c:'#3a5a2a'}];
+const soon=[{t:'حكاية الميناء',c:'#5a3a7a'},{t:'ظل الهرم',c:'#7a4a1a'},{t:'نجمة الصحراء',c:'#1a4a6a'}];
+const cinemas=[{id:1,n:'سينما المعادي',city:'القاهرة'},{id:2,n:'سينما الشيخ زايد',city:'الجيزة'},{id:3,n:'سينما سموحة',city:'الإسكندرية'}];
+const times=['4:00 م','7:00 م','10:00 م'],cats={s:['عادية',120],v:['VIP',200]};
+const concerts=[{id:1,t:'ليالي الطرب',a:'فنان تجريبي ١',v:'دار الأوبرا — القاهرة',dt:'2027-01-15',p:[250,450,800],c:'#a8741a'},{id:2,t:'مهرجان الشتاء الموسيقي',a:'فرقة تجريبية',v:'ستاد الإسكندرية',dt:'2027-02-03',p:[150,300,600],c:'#1c5f7a'},{id:3,t:'ليلة كوميديا',a:'نجم كوميدي تجريبي',v:'مسرح الجيزة',dt:'2027-01-28',p:[100,200,350],c:'#7a2a4a'}];
+const artists=[{n:'فنان تجريبي ١',r:'مطرب',b:'ملف تجريبي: سيرة ذاتية مختصرة وأبرز الأعمال والأخبار المرتبطة.'},{n:'فنانة تجريبية ٢',r:'ممثلة',b:'ملف تجريبي: سيرة ذاتية مختصرة وأبرز الأعمال والأخبار المرتبطة.'},{n:'مخرج تجريبي ٣',r:'مخرج',b:'ملف تجريبي: سيرة ذاتية مختصرة وأبرز الأعمال والأخبار المرتبطة.'},{n:'نجم كوميدي تجريبي',r:'ممثل',b:'ملف تجريبي: سيرة ذاتية مختصرة وأبرز الأعمال والأخبار المرتبطة.'}];
+const baseNews=[{t:'افتتاح موسم سينمائي جديد بعدة أفلام مصرية',s:'أخبار السينما',c:'#a8741a',x:'خبر تجريبي لعرض شكل المقال داخل المنصة. يتم استبداله بمحتوى حقيقي من المحررين بعد المراجعة والتحقق.'},{t:'الإعلان عن حفلات الشتاء في القاهرة والإسكندرية',s:'الحفلات',c:'#1c5f7a',x:'خبر تجريبي عن الحفلات القادمة وأماكنها ومواعيدها.'},{t:'عرض أول لفيلم «ليالي القاهرة» بحضور صناعه',s:'أخبار الفن',c:'#7a2a4a',x:'خبر تجريبي عن العروض الخاصة والمناسبات الفنية.'},{t:'مهرجان سينمائي يعلن لجنة التحكيم',s:'المهرجانات',c:'#3a5a2a',x:'خبر تجريبي عن المهرجانات السينمائية والتكريمات.'}];
+const news=()=>[...store.get('news',[]),...baseNews];
+const pages=[['home','الرئيسية'],['news','الأخبار'],['cinema','السينما'],['concerts','الحفلات'],['artists','الفنانون'],['bookings','حجوزاتي']];
+const hash=s=>{let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
+const rnd=seed=>{let x=seed||1;return()=>(x=Math.imul(x,1664525)+1013904223>>>0)/4294967296};
+let sel={};
+const money=n=>n.toLocaleString('ar-EG')+' ج.م';
+function qr(code){const r=rnd(hash(code));let o='';for(let i=0;i<21;i++)for(let j=0;j<21;j++){const f=(i<7&&j<7)||(i<7&&j>13)||(i>13&&j<7);if(f?(i%6==0||j%6==0||(i%6>1&&i%6<5&&j%6>1&&j%6<5)||(i>13&&j%6==0)||(j>13&&i%6==0&&i<7)):r()>.5)o+=`<rect x="${j}" y="${i}" width="1" height="1"/>`}return`<svg viewBox="-1 -1 23 23" width="110" height="110" fill="currentColor" role="img" aria-label="رمز QR تجريبي"><rect x="-1" y="-1" width="23" height="23" fill="#fff"/><g fill="#000">${o}</g></svg>`}
+const newsCard=n=>`<div class="card"><div class="poster wide" style="--c:${n.c}">${esc(n.t)}</div><div class="b"><span class="chip">${esc(n.s)}</span><p class="mut">${esc(n.x)}</p></div></div>`;
+const filmCard=f=>`<div class="card"><div class="poster" style="--c:${f.c}">${f.t}</div><div class="b"><h3>${f.t}</h3><div class="mut">${f.g} • ${f.d}</div><button class="btn" onclick="pick(${f.id})">احجز الآن</button></div></div>`;
+const concCard=c=>`<div class="card"><div class="poster wide" style="--c:${c.c}">${c.t}</div><div class="b"><h3>${c.a}</h3><div class="mut">${c.v}<br>${c.dt}</div><div class="mut">تبدأ من ${money(c.p[0])}</div><button class="btn" onclick="pickC(${c.id})">احجز</button></div></div>`;
+const demo='<div class="note">نسخة تجريبية: الدفع والتذاكر محاكاة محلية داخل متصفحك. لا يتم تأكيد أي حجز حقيقي دون ربط فعلي بدار العرض ومزود التذاكر وبوابة دفع مصرية.</div>';
+const V={
+home:()=>`<div class="hero"><h1>بوابتك إلى عالم الفن</h1><p>أخبار الفن والسينما، وحجز تذاكر الأفلام والحفلات في مكان واحد.</p><button class="btn" onclick="location.hash='cinema'">احجز تذكرة سينما</button> <button class="btn o" style="color:#f3efe6" onclick="location.hash='concerts'">الحفلات القادمة</button></div>
+<h2>الأخبار الرئيسية</h2><div class="grid">${news().slice(0,4).map(newsCard).join('')}</div>
+<h2>معروض حالياً</h2><div class="grid">${films.map(filmCard).join('')}</div>
+<h2>قريباً في السينما</h2><div class="grid">${soon.map(f=>`<div class="card"><div class="poster" style="--c:${f.c}">${f.t}</div></div>`).join('')}</div>
+<h2>الحفلات القادمة</h2><div class="grid">${concerts.map(concCard).join('')}</div>
+<h2>الفنانون</h2><div class="grid">${artists.slice(0,4).map(a=>`<div class="card b"><h3>${a.n}</h3><span class="chip">${a.r}</span></div>`).join('')}</div>`,
+news:()=>`<h2>أخبار الفن والسينما</h2><div class="grid">${news().map(newsCard).join('')}</div>`,
+artists:()=>`<h2>دليل الفنانين</h2><div class="grid">${artists.map(a=>`<div class="card b"><h3>${a.n}</h3><span class="chip">${a.r}</span><p class="mut">${a.b}</p></div>`).join('')}</div>`,
+cinema:()=>`${demo}<h2>الأفلام المعروضة</h2><div class="grid">${films.map(filmCard).join('')}</div><h2>دليل دور السينما</h2><div class="grid">${cinemas.map(c=>`<div class="card b"><h3>${c.n}</h3><div class="mut">${c.city}</div></div>`).join('')}</div>`,
+concerts:()=>`${demo}<h2>الحفلات والفعاليات</h2><div class="grid">${concerts.map(concCard).join('')}</div>`,
+book:()=>{const f=films.find(x=>x.id==sel.f),k=`${sel.f}-${sel.ci}-${sel.tm}`,taken=store.get('seats:'+k,[]),r=rnd(hash(k)),sold=new Set();
+ 'ABCDEFGH'.split('').forEach(a=>{for(let i=1;i<=10;i++)if(r()<.2)sold.add(a+i)});taken.forEach(x=>sold.add(x));sel.sold=sold;sel.k=k;
+ const price=cats[sel.cat][1],total=sel.seats.length*price;
+ return`${demo}<h2>حجز: ${f.t}</h2><div class="row"><select onchange="sel.ci=+this.value;sel.seats=[];go()">${cinemas.map(c=>`<option value="${c.id}" ${c.id==sel.ci?'selected':''}>${c.city} — ${c.n}</option>`).join('')}</select><select onchange="sel.tm=+this.value;sel.seats=[];go()">${times.map((t,i)=>`<option value="${i}" ${i==sel.tm?'selected':''}>${t}</option>`).join('')}</select><select onchange="sel.cat=this.value;go()"><option value="s" ${sel.cat=='s'?'selected':''}>عادية — ${money(120)}</option><option value="v" ${sel.cat=='v'?'selected':''}>VIP — ${money(200)}</option></select></div>
+<div class="box"><div class="scr"></div><div class="seats" style="grid-template-columns:repeat(10,30px)">${'ABCDEFGH'.split('').map(a=>Array.from({length:10},(_,i)=>{const id=a+(i+1),t=sold.has(id),p=sel.seats.includes(id);return`<button class="s ${t?'t':''} ${p?'p':''}" ${t?'disabled':''} onclick="seat('${id}')" aria-label="مقعد ${id}">${id}</button>`}).join('')).join('')}</div><p class="mut" style="text-align:center">الشاشة في الأعلى • الرمادي محجوز • الذهبي مختار</p></div>
+<div class="box"><b>مراجعة الحجز:</b> ${f.t} — ${cinemas.find(c=>c.id==sel.ci).n} — ${times[sel.tm]}<br>المقاعد: ${sel.seats.join('، ')||'—'}<br><b>الإجمالي: ${money(total)}</b><div class="row"><button class="btn" ${sel.seats.length?'':'disabled'} onclick="payCinema()">ادفع (محاكاة)</button></div></div>`},
+conc:()=>{const c=concerts.find(x=>x.id==sel.c),names=['اقتصادية','مميزة','VIP'],tot=c.p[sel.tier]*sel.n;
+ return`${demo}<h2>${c.t}</h2><div class="box"><div class="mut">${c.a} • ${c.v} • ${c.dt}</div><div class="row"><select onchange="sel.tier=+this.value;go()">${names.map((n,i)=>`<option value="${i}" ${i==sel.tier?'selected':''}>${n} — ${money(c.p[i])}</option>`).join('')}</select><input type="number" min="1" max="8" value="${sel.n}" onchange="sel.n=Math.max(1,Math.min(8,+this.value||1));go()" style="width:80px"></div><b>الإجمالي: ${money(tot)}</b><div class="row"><button class="btn" onclick="payConc()">ادفع (محاكاة)</button></div></div>`},
+ticket:()=>{const b=store.get('bookings',[]).find(x=>x.id==sel.t);return b?`<h2>تم تأكيد الحجز (تجريبي)</h2>${tkt(b)}<button class="btn" onclick="location.hash='bookings'">كل حجوزاتي</button>`:'<p>لا توجد تذكرة.</p>'},
+bookings:()=>{const bs=store.get('bookings',[]);return`<h2>حجوزاتي</h2>${bs.length?bs.map(tkt).join(''):'<div class="box">لا توجد حجوزات بعد.</div>'}`},
+about:()=>`<h2>معلومات وسياسات</h2><div class="box">منصة فنانين مصر منصة إعلامية وترفيهية. هذه النسخة تجريبية؛ الصفحات القانونية (الخصوصية، الشروط، الاسترجاع، الملكية الفكرية) تُكتب وتُراجع قانونياً قبل الإطلاق.</div>`,
+admin:()=>{const bs=store.get('bookings',[]),rev=bs.reduce((a,b)=>a+b.total,0);return`<h2>لوحة الإدارة (تجريبية بدون تسجيل دخول)</h2><div class="note">في النسخة الحقيقية تُحمى اللوحة بتسجيل دخول وصلاحيات متعددة المستويات.</div><div class="grid"><div class="card b"><h3>${bs.length}</h3><div class="mut">عدد الحجوزات</div></div><div class="card b"><h3>${money(rev)}</h3><div class="mut">الإيرادات</div></div><div class="card b"><h3>${news().length}</h3><div class="mut">الأخبار</div></div></div>
+<h2>إضافة خبر</h2><div class="box"><div class="row"><input id="nt" placeholder="العنوان" style="flex:1"><input id="ns" placeholder="القسم" value="أخبار الفن"></div><textarea id="nx" rows="3" placeholder="نص الخبر" style="width:100%"></textarea><div class="row"><label><input type="checkbox" id="nb"> خبر عاجل</label><button class="btn" onclick="addNews()">نشر</button></div></div>
+<h2>سجل الحجوزات</h2><div class="box" style="overflow-x:auto"><table><tr><th>الرقم</th><th>النوع</th><th>العنوان</th><th>الإجمالي</th></tr>${bs.map(b=>`<tr><td>${b.id}</td><td>${b.type}</td><td>${esc(b.title)}</td><td>${money(b.total)}</td></tr>`).join('')||'<tr><td colspan="4">—</td></tr>'}</table></div>`}
+};
+const tkt=b=>`<div class="box ticket"><div style="color:#000">${qr(b.id)}</div><div><b>${esc(b.title)}</b><br>${esc(b.detail)}<br>رقم الحجز: <b>${b.id}</b> • ${money(b.total)}<br><span class="mut">رمز QR توضيحي فقط</span></div></div>`;
+function pick(id){sel={f:id,ci:1,tm:0,cat:'s',seats:[]};location.hash='book'}
+function pickC(id){sel={c:id,tier:0,n:1};location.hash='conc'}
+function seat(id){const i=sel.seats.indexOf(id);i<0?sel.seats.push(id):sel.seats.splice(i,1);go()}
+function save(b){const a=store.get('bookings',[]);a.unshift(b);store.set('bookings',a);sel.t=b.id;location.hash='ticket'}
+function payCinema(){if(!sel.seats.length)return;const taken=store.get('seats:'+sel.k,[]);if(sel.seats.some(s=>taken.includes(s))){alert&&0;sel.seats=[];go();return}
+ store.set('seats:'+sel.k,[...taken,...sel.seats]);const f=films.find(x=>x.id==sel.f);
+ save({id:'FM'+(hash(sel.k+Date.now())%900000+100000),type:'سينما',title:f.t,detail:`${cinemas.find(c=>c.id==sel.ci).n} • ${times[sel.tm]} • مقاعد ${sel.seats.join('، ')}`,total:sel.seats.length*cats[sel.cat][1]})}
+function payConc(){const c=concerts.find(x=>x.id==sel.c);save({id:'FC'+(hash(c.t+Date.now())%900000+100000),type:'حفلة',title:c.t,detail:`${c.v} • ${c.dt} • ${sel.n} تذكرة`,total:c.p[sel.tier]*sel.n})}
+function addNews(){const t=$('#nt').value.trim();if(!t)return;const a=store.get('news',[]);a.unshift({t,s:$('#ns').value||'أخبار الفن',c:'#a8741a',x:$('#nx').value.trim()});store.set('news',a);if($('#nb').checked)store.set('brk',[t,...store.get('brk',[])]);go();tick()}
+function tick(){$('#tk').textContent='عاجل: '+[...store.get('brk',[]),'مرحباً بكم في منصة فنانين مصر (نسخة تجريبية)','حجز المقاعد متاح للتجربة الآن'].join('  •  ')}
+function go(){const h=location.hash.slice(1)||'home',v=V[h]||V.home;let out;
+ if((h=='book'&&!sel.f)||(h=='conc'&&!sel.c))out=V.home();else out=v();
+ $('#app').innerHTML=out;$('#nav').innerHTML=pages.map(p=>`<a href="#${p[0]}" class="${p[0]==h?'on':''}">${p[1]}</a>`).join('')}
+$('#q').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const q=e.target.value.trim();if(!q)return;
+ const r=[...news().filter(n=>n.t.includes(q)).map(newsCard),...films.filter(f=>f.t.includes(q)).map(filmCard),...artists.filter(a=>a.n.includes(q)).map(a=>`<div class="card b"><h3>${a.n}</h3><span class="chip">${a.r}</span></div>`)];
+ $('#app').innerHTML=`<h2>نتائج: ${esc(q)}</h2>${r.length?`<div class="grid">${r.join('')}</div>`:'<div class="box">لا نتائج.</div>'}`;scrollTo(0,0)});
+addEventListener('hashchange',()=>{go();scrollTo(0,0)});tick();go();
+</script>
+</body>
+</html>
